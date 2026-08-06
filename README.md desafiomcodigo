@@ -1,0 +1,22 @@
+
+// ==============================================================================
+// Desafio de Código DIO: Média Final do Aluno
+// Linguagem: JavaScript
+// ==============================================================================
+// 1. Lê a entrada de texto do usuário e converte para número decimal (float)
+let media = parseFloat(gets());
+// 2. Primeiro teste: verifica se a média é menor que 5
+if (media < 5) {
+    // Se for menor que 5, o aluno está reprovado ('REP')
+    print('REP');
+    
+// 3. Segundo teste: se não caiu no primeiro 'if', verifica se a média está entre 5 e 7
+// Nota: '&&' é o operador lógico "E" (ambas as condições precisam ser verdadeiras)
+} else if (media >= 5 && media < 7) {
+    // Se a média for maior/igual a 5 E menor que 7, o aluno está em recuperação ('REC')
+    print('REC');
+    
+// 4. Terceiro caminho: se a média não for menor que 5 e nem menor que 7 (ou seja, 7 ou mais)
+} else {
+    // Caso a média seja 7 ou mais, o aluno está aprovado ('APR')
+    print('APR');
